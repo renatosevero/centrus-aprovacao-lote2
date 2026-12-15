@@ -21,6 +21,16 @@ window.DADOS={
    ]
   },
   {
+   "id": "carotidas-pulso",
+   "data": "Sáb 26/12",
+   "tipo": "Post",
+   "titulo": "Doppler de carótidas: o pulso no pescoço",
+   "leg": "Coloque dois dedos do lado do pescoço, logo abaixo do queixo. Sentiu o pulso? Ali passam as artérias carótidas, que levam sangue para o cérebro.\n\nO Doppler de carótidas é o exame que avalia o fluxo de sangue nessas artérias, quando existe indicação médica.\n\nSentiu? Comente \"senti\" e mande para alguém testar também.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/p_carotidas-pulso.jpg"
+   ]
+  },
+  {
    "id": "r1",
    "data": "Seg 28/12",
    "tipo": "Reels",
@@ -30,23 +40,39 @@ window.DADOS={
    "capa": "m/r_02_capa.jpg"
   },
   {
-   "id": "olho",
+   "id": "fases-gestacao",
    "data": "Ter 29/12",
-   "tipo": "Post",
-   "titulo": "O Ultrassom avalia até o olho",
-   "leg": "Pouca gente sabe, mas o Ultrassom também avalia os olhos.\n\nEle ajuda o médico a enxergar estruturas internas quando há alguma alteração que precisa de investigação.\n\nVocê sabia? Responde com 👁️ nos comentários.\n\n📲 (53) 98106-0005",
+   "tipo": "Carrossel",
+   "titulo": "Qual Ultrassom em cada fase da gestação",
+   "leg": "Deu positivo e já bateu a dúvida de quais Ultrassons vêm pela frente? Montamos um guia simples, fase por fase.\n\nQuem define cada exame e o momento certo é o seu médico, no pré-natal.\n\nSalve para consultar depois e mande para uma amiga grávida.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_olho.jpg"
+    "m/c_fases-gestacao_01.jpg",
+    "m/c_fases-gestacao_02.jpg",
+    "m/c_fases-gestacao_03.jpg",
+    "m/c_fases-gestacao_04.jpg",
+    "m/c_fases-gestacao_05.jpg",
+    "m/c_fases-gestacao_06.jpg",
+    "m/c_fases-gestacao_07.jpg",
+    "m/c_fases-gestacao_08.jpg"
    ]
   },
   {
-   "id": "hora-do-almoco",
+   "id": "r6",
    "data": "Qua 30/12",
+   "tipo": "Reels",
+   "titulo": "Morfológico ou 4D: existe diferença?",
+   "leg": "Morfológico e 4D não são a mesma coisa, e um não substitui o outro.\n\nO morfológico avalia com detalhe a formação do bebê. O 4D mostra o rostinho em movimento. Cada um tem o seu momento na gestação.\n\nVocê sabia a diferença? Responda nos comentários e mande para quem está grávida.\n\n📲 (53) 98106-0005",
+   "video": "m/r_r6.mp4",
+   "capa": "m/r_r6_capa.jpg"
+  },
+  {
+   "id": "carotidas-x-pescoco",
+   "data": "Qui 31/12",
    "tipo": "Post",
-   "titulo": "Exame na hora do almoço",
-   "leg": "Sabe aquele intervalo de almoço que nunca dá para nada? Aqui ele dá para o seu exame.\n\nA Clínica Centrus atende de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia.\n\nMarque aqui quem vive dizendo que não tem tempo. 😉\n\n📲 (53) 98106-0005",
+   "titulo": "Doppler de carótidas ou Ultrassom do pescoço",
+   "leg": "Os dois são feitos no pescoço, mas olham coisas diferentes.\n\nO Ultrassom cervical avalia as estruturas da região, como os linfonodos. O Doppler de carótidas avalia o fluxo de sangue nas artérias que levam sangue ao cérebro.\n\nO seu pedido diz qual deles? Salve para não confundir na hora de agendar.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_hora-do-almoco.jpg"
+    "m/p_carotidas-x-pescoco.jpg"
    ]
   },
   {
@@ -60,13 +86,19 @@ window.DADOS={
    ]
   },
   {
-   "id": "meta-2027",
+   "id": "semanas-4d",
    "data": "Seg 04/01",
-   "tipo": "Post",
-   "titulo": "Sua lista de 2027",
-   "leg": "Ano novo, lista nova. E a saúde merece um lugar nela.\n\nAquele exame que o médico pediu e ficou para depois pode ser o primeiro item riscado de 2027.\n\nConta pra gente: qual cuidado está na sua lista?\n\n📲 (53) 98106-0005",
+   "tipo": "Carrossel",
+   "titulo": "Com quantas semanas fazer o 4D",
+   "leg": "Essa é uma das perguntas que mais ouvimos das gestantes. Arraste para ver o que muda de uma fase para outra.\n\nA equipe orienta o melhor momento para o seu exame.\n\nCom quantas semanas você está? Comente aqui que a gente responde.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_meta-2027.jpg"
+    "m/c_semanas-4d_01.jpg",
+    "m/c_semanas-4d_02.jpg",
+    "m/c_semanas-4d_03.jpg",
+    "m/c_semanas-4d_04.jpg",
+    "m/c_semanas-4d_05.jpg",
+    "m/c_semanas-4d_06.jpg",
+    "m/c_semanas-4d_07.jpg"
    ]
   },
   {
@@ -80,29 +112,22 @@ window.DADOS={
    ]
   },
   {
-   "id": "primeira-vez",
+   "id": "r7",
    "data": "Qua 06/01",
-   "tipo": "Carrossel",
-   "titulo": "Primeira vez no Ultrassom",
-   "leg": "Ficou com receio antes do seu primeiro Ultrassom? É normal.\n\nArraste para o lado e veja como o exame acontece, do começo ao fim.\n\nMande para alguém que vai fazer o primeiro exame. 💚\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/c_pv_01.jpg",
-    "m/c_pv_02.jpg",
-    "m/c_pv_03.jpg",
-    "m/c_pv_04.jpg",
-    "m/c_pv_05.jpg",
-    "m/c_pv_06.jpg",
-    "m/c_pv_07.jpg"
-   ]
+   "tipo": "Reels",
+   "titulo": "Foto do bebê com IA: o que é real?",
+   "leg": "Os aplicativos de IA que deixam a foto do bebê \"mais realista\" viraram moda. Mas o que aparece ali é um desenho criado em cima do exame.\n\nA imagem do Ultrassom é a imagem real, e quem avalia o bebê é o médico, no laudo.\n\nVocê já testou um desses aplicativos? Conta nos comentários.\n\n📲 (53) 98106-0005",
+   "video": "m/r_r7.mp4",
+   "capa": "m/r_r7_capa.jpg"
   },
   {
-   "id": "whatsapp",
+   "id": "abdominal-total-superior",
    "data": "Qui 07/01",
    "tipo": "Post",
-   "titulo": "Agendar pelo WhatsApp",
-   "leg": "Sem fila, sem espera ao telefone.\n\nMande uma mensagem no WhatsApp, diga qual exame o seu médico pediu e escolha o melhor horário para você.\n\n📲 (53) 98106-0005",
+   "titulo": "Abdominal total ou superior",
+   "leg": "O abdominal superior avalia os órgãos da parte de cima da barriga, como fígado, vesícula, pâncreas e baço.\n\nO abdominal total inclui também os rins, a bexiga e a região da pelve. O médico escolhe o exame de acordo com o que precisa investigar.\n\nSalve para conferir no seu pedido antes de agendar.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_whatsapp.jpg"
+    "m/p_abdominal-total-superior.jpg"
    ]
   },
   {
@@ -115,6 +140,23 @@ window.DADOS={
    "capa": "m/r_06_capa.jpg"
   },
   {
+   "id": "carotidas-como-e",
+   "data": "Sáb 09/01",
+   "tipo": "Carrossel",
+   "titulo": "Doppler de carótidas: como é o exame",
+   "leg": "Recebeu o pedido de Doppler de carótidas e ficou em dúvida sobre como é? Arraste para ver, passo a passo.\n\nÉ um exame rápido, sem agulha e sem radiação.\n\nMande para quem está com esse pedido parado na gaveta.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/c_carotidas-como-e_01.jpg",
+    "m/c_carotidas-como-e_02.jpg",
+    "m/c_carotidas-como-e_03.jpg",
+    "m/c_carotidas-como-e_04.jpg",
+    "m/c_carotidas-como-e_05.jpg",
+    "m/c_carotidas-como-e_06.jpg",
+    "m/c_carotidas-como-e_07.jpg",
+    "m/c_carotidas-como-e_08.jpg"
+   ]
+  },
+  {
    "id": "r3",
    "data": "Seg 11/01",
    "tipo": "Reels",
@@ -124,13 +166,20 @@ window.DADOS={
    "capa": "m/r_07_capa.jpg"
   },
   {
-   "id": "bexiga-cheia",
+   "id": "duvidas-gestacao",
    "data": "Ter 12/01",
-   "tipo": "Post",
-   "titulo": "Por que beber água antes do exame",
-   "leg": "Parece estranho chegar com vontade de ir ao banheiro, né?\n\nEm alguns exames, a bexiga cheia funciona como uma janela: ajuda a enxergar melhor os órgãos da pelve.\n\nNa dúvida sobre o seu preparo, pergunte no agendamento. A gente explica tudo.\n\n📲 (53) 98106-0005",
+   "tipo": "Carrossel",
+   "titulo": "5 dúvidas do primeiro Ultrassom da gestação",
+   "leg": "O primeiro Ultrassom da gestação vem cheio de perguntas. Juntamos as que mais aparecem por aqui.\n\nE a sua dúvida, qual é? Comente aqui que a gente responde.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_bexiga-cheia.jpg"
+    "m/c_duvidas-gestacao_01.jpg",
+    "m/c_duvidas-gestacao_02.jpg",
+    "m/c_duvidas-gestacao_03.jpg",
+    "m/c_duvidas-gestacao_04.jpg",
+    "m/c_duvidas-gestacao_05.jpg",
+    "m/c_duvidas-gestacao_06.jpg",
+    "m/c_duvidas-gestacao_07.jpg",
+    "m/c_duvidas-gestacao_08.jpg"
    ]
   },
   {
@@ -144,14 +193,13 @@ window.DADOS={
    ]
   },
   {
-   "id": "mito-radiacao",
+   "id": "r8",
    "data": "Qui 14/01",
-   "tipo": "Post",
-   "titulo": "Mito ou verdade: radiação",
-   "leg": "Mito! O Ultrassom usa ondas sonoras, não radiação.\n\nPor isso ele pode ser feito com tranquilidade, inclusive na gestação.\n\nVocê acertou? Responda nos comentários: mito ou verdade?\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/p_mito-radiacao.jpg"
-   ]
+   "tipo": "Reels",
+   "titulo": "Transvaginal ou pélvico: por que muda?",
+   "leg": "Por que uma amiga fez o exame pela barriga e você vai fazer o transvaginal? Porque são caminhos diferentes para a mesma região.\n\nNo pélvico, o transdutor fica na barriga. No transvaginal, ele chega mais perto do útero e dos ovários. Quem escolhe é o seu médico.\n\nMande para aquela amiga que sempre pergunta isso.\n\n📲 (53) 98106-0005",
+   "video": "m/r_r8.mp4",
+   "capa": "m/r_r8_capa.jpg"
   },
   {
    "id": "r4",
@@ -163,13 +211,32 @@ window.DADOS={
    "capa": "m/r_09_capa.jpg"
   },
   {
-   "id": "adiando",
+   "id": "r9",
+   "data": "Sáb 16/01",
+   "tipo": "Reels",
+   "titulo": "Doppler de carótidas: por que no pescoço?",
+   "leg": "Se a preocupação é o cérebro, por que o exame é feito no pescoço? Porque é por ali que passam as carótidas, as artérias que levam sangue até a cabeça.\n\nO Doppler mostra esse fluxo em cores na tela e ajuda o médico na avaliação, quando existe indicação.\n\nSabia disso? Mande para alguém que vai fazer o exame.\n\n📲 (53) 98106-0005",
+   "video": "m/r_r9.mp4",
+   "capa": "m/r_r9_capa.jpg"
+  },
+  {
+   "id": "qual-exame-pedido",
    "data": "Seg 18/01",
    "tipo": "Post",
-   "titulo": "Marque quem está adiando os exames",
-   "leg": "Todo mundo conhece alguém com um pedido de exame esquecido na gaveta (ou na porta da geladeira).\n\nMarque essa pessoa e ajude a lembrar: cuidar da saúde também é cuidar de quem a gente ama. 💚\n\n📲 (53) 98106-0005",
+   "titulo": "Qual exame está no seu pedido?",
+   "leg": "Pedido na mão e nenhuma ideia de como é o exame? Acontece com muita gente.\n\nComente aqui o nome do exame que está no seu pedido. A gente explica como ele é feito e se precisa de preparo.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_adiando.jpg"
+    "m/p_qual-exame-pedido.jpg"
+   ]
+  },
+  {
+   "id": "carotidas-cores",
+   "data": "Ter 19/01",
+   "tipo": "Post",
+   "titulo": "Doppler de carótidas: o sangue na tela",
+   "leg": "Dá, sim. No Doppler de carótidas, o fluxo de sangue aparece em cores na tela do aparelho, e o exame ainda tem som.\n\nCom essas informações, o médico avalia como o sangue está chegando pelas carótidas, quando existe indicação médica.\n\nVocê já tinha visto isso? Mande para alguém curioso.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/p_carotidas-cores.jpg"
    ]
   },
   {
@@ -182,24 +249,27 @@ window.DADOS={
    "capa": "m/r_11_capa.jpg"
   },
   {
-   "id": "primeira-imagem-bebe",
+   "id": "agende-3-passos",
    "data": "Qui 21/01",
-   "tipo": "Post",
-   "titulo": "A primeira imagem do bebê",
-   "leg": "Tem momentos que a gente nunca esquece. A primeira imagem do bebê é um deles.\n\nConta pra gente nos comentários: com quantas semanas você viu o seu bebê pela primeira vez? 💚\n\n📲 (53) 98106-0005",
+   "tipo": "Carrossel",
+   "titulo": "Agende em 3 passos",
+   "leg": "Agendar seu exame na Clínica Centrus é mais simples do que parece. Arraste e veja.\n\nAtendemos de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia.\n\nSalve para quando precisar.\n\n📲 (53) 98106-0005",
    "img": [
-    "m/p_primeira-imagem-bebe.jpg"
+    "m/c_agende-3-passos_01.jpg",
+    "m/c_agende-3-passos_02.jpg",
+    "m/c_agende-3-passos_03.jpg",
+    "m/c_agende-3-passos_04.jpg",
+    "m/c_agende-3-passos_05.jpg"
    ]
   },
   {
-   "id": "ovulacao",
+   "id": "r10",
    "data": "Sex 22/01",
-   "tipo": "Post",
-   "titulo": "Controle de Ovulação",
-   "leg": "Tentando engravidar? O Ultrassom pode acompanhar o crescimento do folículo e mostrar quando a ovulação está próxima.\n\nÉ um exame simples, que ajuda no planejamento com o seu médico.\n\nMande para quem está nessa fase. 💚\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/p_ovulacao.jpg"
-   ]
+   "tipo": "Reels",
+   "titulo": "Você sabe onde fica a Centrus?",
+   "leg": "A Clínica Centrus fica na R. Dr. Cassiano, 452, em Pelotas.\n\nAtendemos de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia. Dá para fazer o exame até no intervalo do almoço.\n\nSalve este vídeo e mande para quem precisa agendar.\n\n📲 (53) 98106-0005 📞 (53) 3025-2051",
+   "video": "m/r_r10.mp4",
+   "capa": "m/r_r10_capa.jpg"
   }
  ],
  "stories": [
