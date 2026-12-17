@@ -4,8 +4,8 @@ window.DADOS={
    "id": "horario-fim-de-ano",
    "data": "Qua 23/12",
    "tipo": "Post",
-   "titulo": "Horário de fim de ano",
-   "leg": "Dezembro corrido? A gente se organiza com você.\n\nNos dias 24 e 31 de dezembro, atendemos até 11h30. Nos outros dias, de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia.\n\nGaranta seu horário antes das festas.\n\n📲 (53) 98106-0005",
+   "titulo": "Comunicado: horários de fim de ano",
+   "leg": "Fim de ano com horários especiais na Centrus. Confira:\n\n23/12: das 8h às 15h30, com exames, agendamentos e retirada de laudos.\n24/12: das 8h às 11h30, apenas retirada de laudos e agendamentos.\n31/12: das 8h às 11h30, atendimento normal, com exames, retiradas e agendamentos.\n\nSalve este post para não esquecer e garanta seu horário antes das festas.\n\n📲 (53) 98106-0005",
    "img": [
     "m/p_horario-fim-de-ano.jpg"
    ]
@@ -276,14 +276,20 @@ window.DADOS={
   {
    "id": "s1",
    "data": "21 a 24/12",
-   "titulo": "Horário de Natal",
+   "titulo": "Comunicado: horários de fim de ano",
    "img": "m/story_01_horario_natal.jpg"
   },
   {
    "id": "s2",
    "data": "28 a 31/12",
-   "titulo": "Horário de Ano Novo",
+   "titulo": "Comunicado: horários de fim de ano",
    "img": "m/story_03_horario_ano_novo.jpg"
+  },
+  {
+   "id": "s7",
+   "data": "Foto do WhatsApp (dezembro)",
+   "titulo": "Foto de perfil do WhatsApp: horários de fim de ano",
+   "img": "m/story_whatsapp_foto.jpg"
   },
   {
    "id": "s3",
