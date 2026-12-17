@@ -5,7 +5,7 @@ window.DADOS={
    "data": "Seg 21/12",
    "tipo": "Post",
    "titulo": "Comunicado: horários de fim de ano",
-   "leg": "Fim de ano com horários especiais na Centrus. Confira:\n\n23/12: das 8h às 15h30, com exames, agendamentos e retirada de laudos.\n24/12: das 8h às 11h30, apenas retirada de laudos e agendamentos.\n31/12: das 8h às 11h30, atendimento normal, com exames, retiradas e agendamentos.\n\nSalve este post para não esquecer e garanta seu horário antes das festas.\n\n📲 (53) 98106-0005",
+   "leg": "Fim de ano com horários especiais na Clínica Centrus. Confira:\n\n23/12: das 8h às 15h30, com exames, agendamentos e retirada de laudos.\n24/12: das 8h às 11h30, apenas retirada de laudos e agendamentos.\n31/12: das 8h às 11h30, atendimento normal, com exames, retiradas e agendamentos.\n\nSalve este post para não esquecer e garanta seu horário antes das festas.\n\n📲 (53) 98106-0005",
    "img": [
     "m/p_horario-fim-de-ano.jpg"
    ]
@@ -61,7 +61,7 @@ window.DADOS={
    "data": "Qua 30/12",
    "tipo": "Reels",
    "titulo": "Morfológico ou 4D: existe diferença?",
-   "leg": "Morfológico e 4D não são a mesma coisa, e um não substitui o outro.\n\nO morfológico avalia com detalhe a formação do bebê. O 4D mostra o rostinho em movimento. Cada um tem o seu momento na gestação.\n\nVocê sabia a diferença? Responda nos comentários e mande para quem está grávida.\n\n📲 (53) 98106-0005",
+   "leg": "Morfológico e 4D não são a mesma coisa, e um não substitui o outro.\n\nO Morfológico avalia com detalhe a formação do bebê. O 4D mostra o rostinho em movimento. Cada um tem o seu momento na gestação.\n\nVocê sabia a diferença? Responda nos comentários e mande para quem está grávida.\n\n📲 (53) 98106-0005",
    "video": "m/r_r6.mp4",
    "capa": "m/r_r6_capa.jpg"
   },
@@ -179,8 +179,8 @@ window.DADOS={
    "id": "r8",
    "data": "Qui 14/01",
    "tipo": "Reels",
-   "titulo": "Transvaginal ou pélvico: por que muda?",
-   "leg": "Por que uma amiga fez o exame pela barriga e você vai fazer o transvaginal? Porque são caminhos diferentes para a mesma região.\n\nNo pélvico, o transdutor fica na barriga. No transvaginal, ele chega mais perto do útero e dos ovários. Quem escolhe é o seu médico.\n\nMande para aquela amiga que sempre pergunta isso.\n\n📲 (53) 98106-0005",
+   "titulo": "Transvaginal ou Pélvico: por que muda?",
+   "leg": "Por que uma amiga fez o exame pela barriga e você vai fazer o Transvaginal? Porque são caminhos diferentes para a mesma região.\n\nNo Pélvico, o transdutor fica na barriga. No Transvaginal, ele chega mais perto do útero e dos ovários. Quem escolhe é o seu médico.\n\nMande para aquela amiga que sempre pergunta isso.\n\n📲 (53) 98106-0005",
    "video": "m/r_r8.mp4",
    "capa": "m/r_r8_capa.jpg"
   },
@@ -240,7 +240,7 @@ window.DADOS={
    "id": "r10",
    "data": "Sex 22/01",
    "tipo": "Reels",
-   "titulo": "Você sabe onde fica a Centrus?",
+   "titulo": "Você sabe onde fica a Clínica Centrus?",
    "leg": "A Clínica Centrus fica na R. Dr. Cassiano, 452, em Pelotas.\n\nAtendemos de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia. Dá para fazer o exame até no intervalo do almoço.\n\nSalve este vídeo e mande para quem precisa agendar.\n\n📲 (53) 98106-0005 📞 (53) 3025-2051",
    "video": "m/r_r10.mp4",
    "capa": "m/r_r10_capa.jpg"
