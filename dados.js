@@ -246,23 +246,6 @@ window.DADOS={
    "capa": "m/r_r10_capa.jpg"
   },
   {
-   "id": "carotidas-como-e",
-   "data": "Seg 25/01",
-   "tipo": "Carrossel",
-   "titulo": "Doppler de carótidas: como é o exame",
-   "leg": "Recebeu o pedido de Doppler de carótidas e ficou em dúvida sobre como é? Arraste para ver, passo a passo.\n\nÉ um exame rápido, sem agulha e sem radiação.\n\nMande para quem está com esse pedido parado na gaveta.\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/c_carotidas-como-e_01.jpg",
-    "m/c_carotidas-como-e_02.jpg",
-    "m/c_carotidas-como-e_03.jpg",
-    "m/c_carotidas-como-e_04.jpg",
-    "m/c_carotidas-como-e_05.jpg",
-    "m/c_carotidas-como-e_06.jpg",
-    "m/c_carotidas-como-e_07.jpg",
-    "m/c_carotidas-como-e_08.jpg"
-   ]
-  },
-  {
    "id": "gel-ultrassom",
    "data": "Qua 27/01",
    "tipo": "Post",
@@ -285,9 +268,9 @@ window.DADOS={
  "stories": [
   {
    "id": "s7",
-   "data": "Foto do WhatsApp (dezembro)",
-   "titulo": "Foto de perfil do WhatsApp: horários de fim de ano",
-   "img": "m/story_whatsapp_foto.jpg"
+   "data": "21 a 31/12",
+   "titulo": "Comunicado: horários de fim de ano",
+   "img": "m/story_horarios_fim_de_ano.jpg"
   },
   {
    "id": "s3",
