@@ -140,23 +140,6 @@ window.DADOS={
    "capa": "m/r_06_capa.jpg"
   },
   {
-   "id": "carotidas-como-e",
-   "data": "Sáb 09/01",
-   "tipo": "Carrossel",
-   "titulo": "Doppler de carótidas: como é o exame",
-   "leg": "Recebeu o pedido de Doppler de carótidas e ficou em dúvida sobre como é? Arraste para ver, passo a passo.\n\nÉ um exame rápido, sem agulha e sem radiação.\n\nMande para quem está com esse pedido parado na gaveta.\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/c_carotidas-como-e_01.jpg",
-    "m/c_carotidas-como-e_02.jpg",
-    "m/c_carotidas-como-e_03.jpg",
-    "m/c_carotidas-como-e_04.jpg",
-    "m/c_carotidas-como-e_05.jpg",
-    "m/c_carotidas-como-e_06.jpg",
-    "m/c_carotidas-como-e_07.jpg",
-    "m/c_carotidas-como-e_08.jpg"
-   ]
-  },
-  {
    "id": "r3",
    "data": "Seg 11/01",
    "tipo": "Reels",
@@ -211,15 +194,6 @@ window.DADOS={
    "capa": "m/r_09_capa.jpg"
   },
   {
-   "id": "r9",
-   "data": "Sáb 16/01",
-   "tipo": "Reels",
-   "titulo": "Doppler de carótidas: por que no pescoço?",
-   "leg": "Se a preocupação é o cérebro, por que o exame é feito no pescoço? Porque é por ali que passam as carótidas, as artérias que levam sangue até a cabeça.\n\nO Doppler mostra esse fluxo em cores na tela e ajuda o médico na avaliação, quando existe indicação.\n\nSabia disso? Mande para alguém que vai fazer o exame.\n\n📲 (53) 98106-0005",
-   "video": "m/r_r9.mp4",
-   "capa": "m/r_r9_capa.jpg"
-  },
-  {
    "id": "qual-exame-pedido",
    "data": "Seg 18/01",
    "tipo": "Post",
@@ -270,21 +244,45 @@ window.DADOS={
    "leg": "A Clínica Centrus fica na R. Dr. Cassiano, 452, em Pelotas.\n\nAtendemos de segunda a sexta, das 7h30 às 18h, sem fechar ao meio-dia. Dá para fazer o exame até no intervalo do almoço.\n\nSalve este vídeo e mande para quem precisa agendar.\n\n📲 (53) 98106-0005 📞 (53) 3025-2051",
    "video": "m/r_r10.mp4",
    "capa": "m/r_r10_capa.jpg"
+  },
+  {
+   "id": "carotidas-como-e",
+   "data": "Seg 25/01",
+   "tipo": "Carrossel",
+   "titulo": "Doppler de carótidas: como é o exame",
+   "leg": "Recebeu o pedido de Doppler de carótidas e ficou em dúvida sobre como é? Arraste para ver, passo a passo.\n\nÉ um exame rápido, sem agulha e sem radiação.\n\nMande para quem está com esse pedido parado na gaveta.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/c_carotidas-como-e_01.jpg",
+    "m/c_carotidas-como-e_02.jpg",
+    "m/c_carotidas-como-e_03.jpg",
+    "m/c_carotidas-como-e_04.jpg",
+    "m/c_carotidas-como-e_05.jpg",
+    "m/c_carotidas-como-e_06.jpg",
+    "m/c_carotidas-como-e_07.jpg",
+    "m/c_carotidas-como-e_08.jpg"
+   ]
+  },
+  {
+   "id": "gel-ultrassom",
+   "data": "Qua 27/01",
+   "tipo": "Post",
+   "titulo": "Para que serve o gel do Ultrassom?",
+   "leg": "Gelado, meio grudento e indispensável. Você sabe pra que serve o gel do Ultrassom?\n\nO Ultrassom funciona com ondas de som, e o som não passa bem pelo ar. Entre o transdutor e a sua pele sempre sobra um pouquinho de ar, e o gel ocupa esse espaço pra imagem sair nítida.\n\nPor isso a gente não economiza: sem gel, a tela fica escura e sem detalhes.\n\nE aí, você já sabia? Comenta aqui \"sabia\" ou \"não sabia\".\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/p_gel-ultrassom.jpg"
+   ]
+  },
+  {
+   "id": "r9",
+   "data": "Sex 29/01",
+   "tipo": "Reels",
+   "titulo": "Doppler de carótidas: por que no pescoço?",
+   "leg": "Se a preocupação é o cérebro, por que o exame é feito no pescoço? Porque é por ali que passam as carótidas, as artérias que levam sangue até a cabeça.\n\nO Doppler mostra esse fluxo em cores na tela e ajuda o médico na avaliação, quando existe indicação.\n\nSabia disso? Mande para alguém que vai fazer o exame.\n\n📲 (53) 98106-0005",
+   "video": "m/r_r9.mp4",
+   "capa": "m/r_r9_capa.jpg"
   }
  ],
  "stories": [
-  {
-   "id": "s1",
-   "data": "21 a 24/12",
-   "titulo": "Comunicado: horários de fim de ano",
-   "img": "m/story_01_horario_natal.jpg"
-  },
-  {
-   "id": "s2",
-   "data": "28 a 31/12",
-   "titulo": "Comunicado: horários de fim de ano",
-   "img": "m/story_03_horario_ano_novo.jpg"
-  },
   {
    "id": "s7",
    "data": "Foto do WhatsApp (dezembro)",
