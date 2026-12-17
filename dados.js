@@ -2,12 +2,22 @@ window.DADOS={
  "posts": [
   {
    "id": "horario-fim-de-ano",
-   "data": "Qua 23/12",
+   "data": "Seg 21/12",
    "tipo": "Post",
    "titulo": "Comunicado: horários de fim de ano",
    "leg": "Fim de ano com horários especiais na Centrus. Confira:\n\n23/12: das 8h às 15h30, com exames, agendamentos e retirada de laudos.\n24/12: das 8h às 11h30, apenas retirada de laudos e agendamentos.\n31/12: das 8h às 11h30, atendimento normal, com exames, retiradas e agendamentos.\n\nSalve este post para não esquecer e garanta seu horário antes das festas.\n\n📲 (53) 98106-0005",
    "img": [
     "m/p_horario-fim-de-ano.jpg"
+   ]
+  },
+  {
+   "id": "carotidas-pulso",
+   "data": "Ter 22/12",
+   "tipo": "Post",
+   "titulo": "Doppler de carótidas: o pulso no pescoço",
+   "leg": "Coloque dois dedos do lado do pescoço, logo abaixo do queixo. Sentiu o pulso? Ali passam as artérias carótidas, que levam sangue para o cérebro.\n\nO Doppler de carótidas é o exame que avalia o fluxo de sangue nessas artérias, quando existe indicação médica.\n\nSentiu? Comente \"senti\" e mande para alguém testar também.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/p_carotidas-pulso.jpg"
    ]
   },
   {
@@ -18,16 +28,6 @@ window.DADOS={
    "leg": "Feliz Natal! Que a sua família tenha um dia de paz, saúde e boas lembranças. 🎄\n\nCom carinho, equipe Clínica Centrus.",
    "img": [
     "m/p_natal.jpg"
-   ]
-  },
-  {
-   "id": "carotidas-pulso",
-   "data": "Sáb 26/12",
-   "tipo": "Post",
-   "titulo": "Doppler de carótidas: o pulso no pescoço",
-   "leg": "Coloque dois dedos do lado do pescoço, logo abaixo do queixo. Sentiu o pulso? Ali passam as artérias carótidas, que levam sangue para o cérebro.\n\nO Doppler de carótidas é o exame que avalia o fluxo de sangue nessas artérias, quando existe indicação médica.\n\nSentiu? Comente \"senti\" e mande para alguém testar também.\n\n📲 (53) 98106-0005",
-   "img": [
-    "m/p_carotidas-pulso.jpg"
    ]
   },
   {
