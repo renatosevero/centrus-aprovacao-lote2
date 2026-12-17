@@ -98,7 +98,7 @@ function card(p){
   let midia;
   if(p.video){midia=`<div class="midia reels"><video src="${p.video}" poster="${p.capa}" controls playsinline preload="none"></video></div>`;}
   else{const st=p.tipo==="Story",wh=st?'width="720" height="1280"':'width="1080" height="1350"';
-    midia=`<div class="midia"><img src="${p.img[0]}?v=3" alt="${esc(p.titulo)}${p.img.length>1?", lâmina 1 de "+p.img.length:""}" ${wh} loading="lazy" draggable="false"></div>`
+    midia=`<div class="midia"><img src="${p.img[0]}?v=4" alt="${esc(p.titulo)}${p.img.length>1?", lâmina 1 de "+p.img.length:""}" ${wh} loading="lazy" draggable="false"></div>`
     +(p.img.length>1?`<div class="passador"><button class="seta esq" aria-label="Lâmina anterior">‹</button><div class="pontos" aria-hidden="true">${p.img.map((_,k)=>`<i class="${k?"":"on"}"></i>`).join("")}</div><span class="contador" aria-live="polite">1/${p.img.length}</span><button class="seta dir" aria-label="Próxima lâmina">›</button></div>`:"");}
   el.innerHTML=`<div class="topo"><span class="data">${esc(p.data)}</span><span class="tipo">${esc(p.tipo)}</span></div>${midia}
   <div class="corpo"><h3>${esc(p.titulo)}</h3>${p.leg?`<details><summary>Ver legenda</summary><div class="leg">${esc(p.leg)}</div></details>`:""}
@@ -106,7 +106,7 @@ function card(p){
   <textarea name="obs_${p.id}" aria-label="Observação sobre ${esc(p.titulo)}" autocomplete="off" placeholder="Ex.: trocar a foto, mudar uma palavra…"></textarea><div class="salvo" aria-live="polite"></div></div>`;
   if(p.img&&p.img.length>1){let i=0;const im=el.querySelector("img"),ct=el.querySelector(".contador");
     const pts=el.querySelectorAll(".pontos i");
-    const vai=d=>{i=(i+d+p.img.length)%p.img.length;im.src=p.img[i]+"?v=3";im.alt=p.titulo+", lâmina "+(i+1)+" de "+p.img.length;ct.textContent=(i+1)+"/"+p.img.length;pts.forEach((x,k)=>x.classList.toggle("on",k===i));};
+    const vai=d=>{i=(i+d+p.img.length)%p.img.length;im.src=p.img[i]+"?v=4";im.alt=p.titulo+", lâmina "+(i+1)+" de "+p.img.length;ct.textContent=(i+1)+"/"+p.img.length;pts.forEach((x,k)=>x.classList.toggle("on",k===i));};
     p.img.slice(1).forEach(u=>{const pre=new Image();pre.loading="lazy";pre.src=u;});
     el.querySelector(".esq").onclick=()=>vai(-1);el.querySelector(".dir").onclick=()=>vai(1);
     let x0=null;const md=el.querySelector(".midia");
