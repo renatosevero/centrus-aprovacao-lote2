@@ -246,6 +246,16 @@ window.DADOS={
    "capa": "m/r_r10_capa.jpg"
   },
   {
+   "id": "aperta-barriga",
+   "data": "Seg 25/01",
+   "tipo": "Post",
+   "titulo": "Por que o médico aperta a barriga no Ultrassom?",
+   "leg": "Quem já fez Ultrassom de abdome conhece: o transdutor vem com uma certa pressão e, às vezes, o médico pede pra você prender a respiração. Mas por quê?\n\nO som do Ultrassom não passa bem pelos gases do intestino. Com uma leve pressão, o transdutor afasta esses gases e chega mais perto dos órgãos, e a imagem fica mais nítida. Já prender a respiração faz o fígado e os rins descerem um pouco, e eles aparecem melhor na tela.\n\nSe incomodar, é só avisar: a gente ajusta na hora.\n\nE você, já passou por isso? Conta aqui nos comentários.\n\n📲 (53) 98106-0005",
+   "img": [
+    "m/p_aperta-barriga.jpg"
+   ]
+  },
+  {
    "id": "gel-ultrassom",
    "data": "Qua 27/01",
    "tipo": "Post",
